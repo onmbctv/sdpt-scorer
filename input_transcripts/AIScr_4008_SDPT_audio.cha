@@ -1,0 +1,198 @@
+@UTF8
+@Window:	0_0_0_0_0_0_459_0_459_0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, INV Investigator
+@ID:	eng|AI_Screen|CHI|4;07.|female|||Target_Child||4008|
+@ID:	eng|AI_Screen|INV|||||Investigator|||
+@Media:	AIScr_4008_SDPT_audio, audio
+@Comment:	Language = English
+@Comment:	Participantid = 4008
+@Comment:	Context = AI_Screen SDPT
+@Comment:	Location = Assessment Room
+@Comment:	Adult = Examiner
+@Comment:	Transcriber = shaw25, 1/21/2026
+@Comment:	SDPT Coding check = tpreza2, 1/23/2026
+@Comment:	Sr coder = shaw25, 1/21/2026
+@Comment:	DOCD =
+@Comment:	BeginLAN
+@Time Start:	00:00
+@Bg:	B1
+*INV:	the balloon is going up . 60161_61653
+*CHI:	to the playground . 62770_64035
+*INV:	uhhuh . 64111_64825
+*INV:	good . 65325_65598
+*INV:	what's happening here ? 66488_67597
+*CHI:	a plane is going up . [+ sr] [+ 01] 67742_69809
+*INV:	the towel is getting wet . 72785_74329
+*CHI:	because someone left <the the the> [/] the shower on . 75721_79848
+*INV:	uhhuh . 79889_80417
+*INV:	okay, go to the next one ? 80887_81757
+*INV:	what's happening here ? 82912_83783
+*CHI:	somebody left the water on . [+ sr] [+ 02] 84586_86919
+*INV:	0np [^ ooh] . 86947_87701
+*INV:	next page . 88071_88593
+*INV:	good job . 89145_89598
+*INV:	the stroller is coming down . 90855_92754
+*CHI:	because there's no baby in there . 92964_95131
+*INV:	0np [^ wow] . 95236_95840
+*INV:	okay, ready for the next one ? 96103_97167
+*INV:	good job . 98554_99007
+*INV:	what's happening here ? 99899_100817
+*CHI:	the thing is going down the snow because somebody tried to get a
+	snack and eat it . [+ sr] [+ 03] 101314_107752
+*INV:	[^ wow] let's go to the next page . 107835_109820
+*INV:	the snowflake is falling down . 112509_114541
+*CHI:	<because all the snow because we because because>
+	[//] it is because <the> [/] the snow is getting at her leg . 114917_127865
+*INV:	uhhuh . 127911_128567
+*INV:	ready ? 129284_129644
+*INV:	what's happening here ? 129784_130800
+*CHI:	<the the> [/] the wind is blowing <the> [/] the leaf down <off>
+	[/] off the tree . [+ sr] [+ 04] 130887_137913
+*INV:	[^ wow] good job Cname . 138011_139648
+*INV:	the soccer ball is rolling in . 140230_142367
+*CHI:	into the thing . 142866_144108
+*INV:	you're right . 144237_144789
+*INV:	next page . 145058_145639
+*INV:	what's happening here ? 147389_148387
+*CHI:	<a> [/] a apple a +... [+ sr] [+ 05] 148799_150738
+*CHI:	what is that ? 152205_152739
+*INV:	you tell me, it's okay . 155226_156347
+*CHI:	0np [^ laughs] . 159316_159734
+*INV:	that's okay . 159897_160286
+*INV:	the milk is spilling out . 160477_161923
+*CHI:	because <he> [/] he dropped it down . 162902_166031
+*INV:	[^ wow] okay next page . 166185_167636
+*INV:	what's happening here ? 168850_169767
+*CHI:	the water spill because the baby did it . [+ sr] [+ 06] 170065_173455
+*INV:	[^ wow] ready for the next one ? 173691_175438
+*INV:	you're doing awesome . 176069_177074
+*INV:	the window is closing . 177618_179569
+*CHI:	<because> [/] because somebody <was> [/] was doing something . 180099_183896
+*INV:	very cool . 184098_184904
+*INV:	ready for the next one ? 184923_185754
+*INV:	good . 186261_186702
+*INV:	what's happening here ? 187603_188665
+*CHI:	um@x the window shutting by itself . [+ sr] [+ 07] 188931_191671
+*INV:	[^ wow] let's go to the next one . 191928_193867
+*INV:	the car is stopping . 195341_197216
+*CHI:	0np [^ laughs] . 198711_199060
+*INV:	what's happening here ? 199808_201062
+*CHI:	the truck is stopping . [+ sr] [+ 08] 201509_203332
+*INV:	you got it . 203412_204381
+*INV:	the boat is moving . 207304_209115
+*CHI:	because <it it it> [/] it had no peoples on it . 210174_214342
+*INV:	[^ oh] that's right . 214558_215754
+*INV:	alright, ready for our next one ? 215794_216787
+*INV:	you're doing awesome . 217499_218532
+*INV:	there we go, good . 220317_221304
+*INV:	what's happening here ? 221731_222637
+*CHI:	the sky is moving . [+ sr] [+ 09] 222963_224734
+*INV:	[^ wow] very cool . 225089_226502
+*INV:	alright let's go to our next one, you're doing awesome Cname . 226510_229029
+*INV:	do you want me to turn the page ? 229927_230845
+*CHI:	yeah . 230908_231268
+*INV:	okay . 231371_231690
+*INV:	the ice is breaking . 234287_236220
+*CHI:	because somebody step on it . 236963_238769
+*INV:	uhhuh . 238886_239545
+*CHI:	and jump . 239808_240562
+*INV:	what's happening +... 241145_241522
+*INV:	[^ oh] we skipped one . 241522_242779
+*CHI:	0np [^ laughs] . 243081_243423
+*INV:	what's happening here ? 243938_245089
+*CHI:	the egg <is is is> [/] is getting open <because> [/] because the
+	tree's letting it get it open . [+ sr] [+ 10] 245296_253719
+*INV:	0np [^ wow] . 253763_254732
+*INV:	alright, ready ? 255621_256213
+*INV:	the bread is cooking . 256549_257785
+*CHI:	in the (1.29) xxx xxx xxx xxx . 258415_261144
+*INV:	uhhuh . 261124_261693
+*INV:	what's happening here ? 261914_262995
+*CHI:	the pizza is burning. [+ sr] [+ 11] 263498_265338
+*INV:	the wheel is turning . 267921_269285
+*INV:	what's happening here ? 272409_273396
+*CHI:	um@x <the the the> [/] the xxx xxx xxx xxx and goes by itself .
+	[+ sr] [+ 12] 273510_280763
+*INV:	that's right, you're doing awesome Cname . 280800_282721
+@Eg:	B1
+@Bg:	B2
+*INV:	the teacher is drinking her coffee . 283198_285049
+*INV:	what's happening here ? 287897_288844
+*CHI:	the horse is drinking some water . [+ sr] [+ 13] 289926_292654
+*INV:	yum . 292957_293520
+*INV:	the grandma is washing her hands . 295016_297303
+*CHI:	is it done now ? 298256_299347
+*INV:	almost, we've only got a few more . 299612_301092
+*INV:	you're doing awesome . 301116_302011
+*INV:	what's happening here ? 302386_303251
+*INV:	we've only got like ten more . 305494_307189
+*INV:	we can do it, ready ? 307647_308477
+*INV:	let's look . 309059_309541
+*INV:	what's happening here ? 310304_311227
+*INV:	do you want to take a jumping break ? 312154_313170
+*INV:	alright, let's jump ready ? 313976_315305
+%com:	takes break to refocus
+*INV:	what's happening here ? 327558_328702
+*CHI:	um@x <the> [/] the grandpa is cleaning his car . [+ sr] [+ 14] 329724_333277
+*INV:	awesome ! 333469_334183
+*INV:	ready, alright . 334229_334917
+*INV:	the lady is riding the motorcycle . 335312_337413
+*CHI:	cause she trying to get back home . 338477_340526
+*INV:	what's happening here ? 340754_341729
+*CHI:	<the> [/] the man is driving the horse . [+ sr] [+ 15] 342290_344925
+*INV:	cool . 345089_346023
+*INV:	the turkey is driving the car . 347032_348977
+*CHI:	what ? 349323_349916
+*INV:	that's silly . 350068_350730
+*INV:	what's happening here ? 352248_353270
+*CHI:	it's getting dark <&+b and and now the car> [//] and now the moon's
+	driving the car . [+ sr] [+ 16] 353531_359701
+*INV:	0np [^ whoa] . 359760_360491
+*INV:	ready ? 360907_361395
+*INV:	the boy is drawing a boat . 361852_363187
+*INV:	ready, let's look at the next one . 365697_366649
+*INV:	what's happening here ? 366944_368052
+*CHI:	the girl is drawing a flower . [+ sr] [+ 17] 368273_370688
+*INV:	awesome . 370989_371773
+*INV:	the girl is throwing the footballs . 372660_374309
+*INV:	what's happening here ? 376734_377709
+*CHI:	um@x the snowballs it's &=throwing:throwing . [+ sr] [+ 18] 378733_382692
+*INV:	that's right, good job . 382780_384475
+*INV:	only a few more . 384815_385582
+*INV:	the man is holding the dishes . 385959_387625
+*INV:	ready ? 389010_389555
+*INV:	what's happening here ? 390987_391980
+*CHI:	<the> [/] the old man is holding a lot of books . [+ sr] [+ 19] 392438_396600
+*INV:	[^ wow] good job . 396839_398333
+*INV:	the monkey is climbing the tree . 399090_400791
+*CHI:	because <they> [/] they like trees . 401208_403589
+*INV:	they do . 403673_404311
+*INV:	what's happening here ? 405523_406511
+*CHI:	the cat is going on the ladder . [+ sr] [+ 20] 406691_409136
+*INV:	you're right . 409261_409934
+*INV:	the girl is building a snowman . 410934_412704
+*CHI:	there no things on her . 413869_415483
+*INV:	uhhuh . 415636_416303
+*INV:	what's happening here ? 416386_417385
+*CHI:	build a sandcastle . [+ sr] [+ 21] 418093_420119
+*INV:	yeah . 420254_420783
+*INV:	alright just a couple more . 421747_423030
+*INV:	here we go [^ oh] thank you that's just a paper clip . 423164_424836
+*INV:	we can just put that here . 425058_425933
+*INV:	the mom is feeding the baby . 426218_427780
+*INV:	[^ ooh] what's happening here ? 430334_431547
+*CHI:	<the the the> [/] the boy is eating <the> [/] the pig &-um food .
+	[+ sr] [+ 22] 432246_438926
+*INV:	0np [^ wow] . 439007_439721
+*INV:	the horse is pulling the sleigh . 442201_443954
+*INV:	what's happening here ? 447979_448803
+*CHI:	<the> [/] the girl is ready to go home . [+ sr] [+ 23] 449123_451846
+*INV:	yeah . 451917_452458
+*INV:	the cat is chasing the squirrel . 453658_455185
+*INV:	what's happening here ? 458201_459078
+*CHI:	the bunny and the big dog is trying to chase <the &+g> [/] the bunny
+	. [+ sr] [+ 24] 459854_464643
+@Eg:	B2
+@End
